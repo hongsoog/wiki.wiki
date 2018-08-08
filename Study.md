@@ -1,8 +1,9 @@
-# 분야별 스터디 내용을 정리합니다.
 
-# Machine Learning, Deep Learning
+분야별 스터디 내용을 정리합니다.
 
-# Linux
+### Machine Learning, Deep Learning
 
-# Etc
+### Linux
+
+### Etc
 - [[github wiki]]
